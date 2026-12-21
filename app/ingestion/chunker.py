@@ -1,19 +1,30 @@
 
-def split_text(text, chunk_size=500, overlap=50):
+def split_text(documents, chunk_size=500, overlap=50):
 
     chunks = []
 
-    start = 0
+    for document in documents:
 
-    while start < len(text):
+        text = document["text"]
+        source = document["source"]
+        page_number = document["page_number"]
 
-        end = start + chunk_size
+        start = 0
 
-        chunk = text[start:end]
+        while start < len(text):
 
-        chunks.append(chunk)
+            end = start + chunk_size
+            chunk_text = text[start:end]
 
-        start += chunk_size - overlap
+            if chunk_text.strip():
+
+                chunks.append({
+                    "text": chunk_text,
+                    "source": source,
+                    "page_number": page_number,
+                    "chunk_id": len(chunks)
+                })
+
+            start += chunk_size - overlap
 
     return chunks
-
