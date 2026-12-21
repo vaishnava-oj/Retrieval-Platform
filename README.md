@@ -1,4 +1,4 @@
-# KnowAI – AI-Based Knowledge Retrieval Platform
+﻿# KnowAI â€“ AI-Based Knowledge Retrieval Platform
 
 ## 1. Project Overview
 
@@ -71,38 +71,38 @@ The platform follows a Retrieval-Augmented Generation (RAG) architecture with mu
 
 ```text
 AI_Knowledge_Retrieval_Platform/
-│
-├── app/
-│   ├── agents/
-│   │   ├── orchestrator.py
-│   │   ├── query_analyzer.py
-│   │   ├── retrieval_agent.py
-│   │   ├── response_generator.py
-│   │   ├── validation_agent.py
-│   │   ├── clarification_agent.py
-│   │   └── conversation_memory.py
-│   │
-│   ├── api/
-│   │   └── main.py
-│   │
-│   ├── ingestion/
-│   ├── retrieval/
-│   └── embeddings/
-│
-├── frontend/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── main.jsx
-│   ├── package.json
-│   └── vite.config.js
-│
-├── data/
-│   └── sample_docs/
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
+â”‚
+â”œâ”€â”€ app/
+â”‚   â”œâ”€â”€ agents/
+â”‚   â”‚   â”œâ”€â”€ orchestrator.py
+â”‚   â”‚   â”œâ”€â”€ query_analyzer.py
+â”‚   â”‚   â”œâ”€â”€ retrieval_agent.py
+â”‚   â”‚   â”œâ”€â”€ response_generator.py
+â”‚   â”‚   â”œâ”€â”€ validation_agent.py
+â”‚   â”‚   â”œâ”€â”€ clarification_agent.py
+â”‚   â”‚   â””â”€â”€ conversation_memory.py
+â”‚   â”‚
+â”‚   â”œâ”€â”€ api/
+â”‚   â”‚   â””â”€â”€ main.py
+â”‚   â”‚
+â”‚   â”œâ”€â”€ ingestion/
+â”‚   â”œâ”€â”€ retrieval/
+â”‚   â””â”€â”€ embeddings/
+â”‚
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ App.jsx
+â”‚   â”‚   â”œâ”€â”€ App.css
+â”‚   â”‚   â””â”€â”€ main.jsx
+â”‚   â”œâ”€â”€ package.json
+â”‚   â””â”€â”€ vite.config.js
+â”‚
+â”œâ”€â”€ data/
+â”‚   â””â”€â”€ sample_docs/
+â”‚
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
 ```
 
 ## 7. Installation and Execution
@@ -183,3 +183,9 @@ The following functionalities have been tested during development:
 ## 9. Future Enhancements
 
 - Improve contextual follow-up question answering
+
+## Evidence and Demo
+
+View the [project evidence folder](./project_evidence/) for screenshots of KnowAI and a demo video of the Read Answer feature.
+
+
