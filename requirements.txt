@@ -8,3 +8,4 @@ pandas
 faiss-cpu
 numpy
 fastembed
+python-dotenv
