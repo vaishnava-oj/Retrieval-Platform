@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://knowai-backend-o8bz.onrender.com";
 
 function App() {
   const [question, setQuestion] = useState("");
@@ -327,3 +327,4 @@ function App() {
 }
 
 export default App;
+
