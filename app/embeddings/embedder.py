@@ -1,5 +1,6 @@
 
-from sentence_transformers import SentenceTransformer
+from fastembed import TextEmbedding
+import numpy as np
 
 model = None
 
@@ -7,12 +8,14 @@ def get_model():
     global model
 
     if model is None:
-        model = SentenceTransformer("all-MiniLM-L6-v2", device="cpu")
+        model = TextEmbedding(
+            model_name="sentence-transformers/all-MiniLM-L6-v2"
+        )
 
     return model
 
 
 def generate_embeddings(chunks):
-    model = get_model()
-    embeddings = model.encode(chunks)
-    return embeddings
+    embedding_model = get_model()
+    embeddings = list(embedding_model.embed(chunks))
+    return np.asarray(embeddings, dtype=np.float32)
