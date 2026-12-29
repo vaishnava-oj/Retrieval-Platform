@@ -10,7 +10,7 @@ __pycache__/
 
 # Uploaded and generated data
 data/uploads/*
-data/vector_store/*
+# data/vector_store is tracked for deployment
 
 # Node.js
 node_modules/
